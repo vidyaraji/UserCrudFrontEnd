@@ -1,7 +1,8 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://crudbackendjdbc-production.up.railway.app"   // your backend
+  
+  baseURL: "https://crudbackendjdbc-production.up.railway.app/"   // your backend
 });
 
 export const getUsers = () => API.get("/getAll");
